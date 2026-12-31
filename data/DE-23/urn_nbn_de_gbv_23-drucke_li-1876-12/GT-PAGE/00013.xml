@@ -6,6 +6,16 @@
         <LastChange>2024-03-06T09:17:56.963288+00:00</LastChange>
   </Metadata>
   <Page imageFilename="00013.jpg" imageWidth="1024" imageHeight="1533">
+    <TextRegion id="eSc_textblock_69346a88" type="drop-capital">
+      <Coords points="55,195 168,195 168,309 55,309"/>
+      <TextLine id="eSc_line_e9bfd8be" >
+        <Coords points="55,195 168,195 168,309 55,309"/>
+        <Baseline points="55,309 168,309"/>
+        <TextEquiv>
+          <Unicode>N</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
     <TextRegion id="eSc_textblock_d878241d"  custom="structure {type:text;}">
       <Coords points="428,126 477,153 628,163 645,200 667,207 863,214 894,269 887,356 850,397 799,412 788,745 690,769 690,789 714,807 880,817 870,837 795,844 795,953 843,960 884,991 887,1010 795,1056 788,1119 768,1144 788,1195 778,1239 628,1228 494,1239 470,1235 445,1208 143,1205 68,1191 74,282 152,275 156,207 190,190 269,193 251,166 187,186 163,169 170,153 370,153 428,126"/>
       <TextLine id="eSc_line_16251395" custom="structure {type:default;}">
@@ -16,8 +26,8 @@
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_8e222799" custom="structure {type:default;}">
-        <Coords points="163,246 786,246 787,232 783,212 458,203 336,208 300,201 198,206 167,200 164,203"/>
-        <Baseline points="166,230 769,236 788,233"/>
+        <Coords points="167,246 786,246 787,232 783,212 458,203 336,208 300,201 198,206 167,200"/>
+        <Baseline points="167,230 769,236 788,233"/>
         <TextEquiv>
           <Unicode>Eminem eqvidem inveniri puto cordatorum,</Unicode>
         </TextEquiv>
@@ -30,7 +40,7 @@
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_a909d445" custom="structure {type:default;}">
-        <Coords points="164,275 784,279 787,270 786,247 698,240 609,245 425,236 424,236 166,237 166,261"/>
+        <Coords points="167,275 784,279 787,270 786,247 698,240 609,245 425,236 424,236 167,237"/>
         <Baseline points="167,263 788,272"/>
         <TextEquiv>
           <Unicode>qvi Philoſophiæ Theoricæ interventu, qvodammo-</Unicode>
@@ -44,8 +54,8 @@
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_8d69829d" custom="structure {type:default;}">
-        <Coords points="117,307 784,309 787,296 786,277 409,266 407,266 144,269 144,275 118,278"/>
-        <Baseline points="119,293 675,300 788,297"/>
+        <Coords points="120,307 784,309 787,296 786,277 409,266 407,266 144,269 144,275 120,278"/>
+        <Baseline points="120,293 675,300 788,297"/>
         <TextEquiv>
           <Unicode>do ad illam, qvæ pedibus eqvisve adiri neqvit, vici-</Unicode>
         </TextEquiv>

@@ -37,6 +37,16 @@
         </TextEquiv>
       </TextLine>
     </TextRegion>
+    <TextRegion id="eSc_textblock_ad60bb6a" type="drop-capital">
+      <Coords points="291,685 390,685 390,789 291,789"/>
+      <TextLine id="eSc_line_ed1bef95" >
+        <Coords points="291,685 390,685 390,789 291,789"/>
+        <Baseline points="291,789 390,789"/>
+        <TextEquiv>
+          <Unicode>E</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
     <TextRegion id="eSc_textblock_79b9a919"  >
       <Coords points="1130,570 964,605 1005,639 1124,645 1137,665 1124,1722 1072,1722 1037,1675 273,1669 279,712 319,652 477,645 466,625 499,617 471,577 279,570 286,426 373,406 1137,426 1130,570"/>
       <TextLine id="eSc_line_16368f84" >
@@ -68,15 +78,15 @@
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_eb2f2ef1" >
-        <Coords points="396,647 381,647 383,712 875,717 877,717 879,717 880,717 890,708 1044,715 1067,707 1095,715 1100,715 1129,705 1129,693 1125,654 1120,649"/>
-        <Baseline points="383,698 1129,693"/>
+        <Coords points="396,647 390,647 390,712 875,717 877,717 879,717 880,717 890,708 1044,715 1067,707 1095,715 1100,715 1129,705 1129,693 1125,654 1120,649"/>
+        <Baseline points="390,698 1129,693"/>
         <TextEquiv>
           <Unicode>S gehoͤren auch hieher/ die wunder⸗</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_42d3a541" >
-        <Coords points="316,777 383,778 384,778 386,778 417,763 597,763 672,778 674,778 676,778 677,778 697,758 742,770 749,770 767,758 842,765 897,768 902,768 917,758 957,772 962,772 1004,760 1015,770 1015,772 1024,772 1037,762 1089,768 1124,757 1125,753 1124,710 318,708 318,752"/>
-        <Baseline points="318,752 1125,753"/>
+        <Coords points="390,776 417,763 597,763 672,778 674,778 676,778 677,778 697,758 742,770 749,770 767,758 842,765 897,768 902,768 917,758 957,772 962,772 1004,760 1015,770 1015,772 1024,772 1037,762 1089,768 1124,757 1125,753 1124,710 390,708"/>
+        <Baseline points="390,752 1125,753"/>
         <TextEquiv>
           <Unicode>ſeltzamen ding/ die vnterweilen vonn</Unicode>
         </TextEquiv>

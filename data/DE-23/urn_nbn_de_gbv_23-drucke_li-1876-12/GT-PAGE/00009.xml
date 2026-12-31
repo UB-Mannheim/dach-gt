@@ -6,6 +6,16 @@
         <LastChange>2024-03-06T09:17:56.789522+00:00</LastChange>
   </Metadata>
   <Page imageFilename="00009.jpg" imageWidth="1024" imageHeight="1533">
+    <TextRegion id="eSc_textblock_cc9dc714" type="drop-capital">
+      <Coords points="65,561 154,561 154,649 65,649"/>
+      <TextLine id="eSc_line_0b4da803" >
+        <Coords points="65,561 154,561 154,649 65,649"/>
+        <Baseline points="65,649 154,649"/>
+        <TextEquiv>
+          <Unicode>D</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
     <TextRegion id="eSc_textblock_c1f05f22"  custom="structure {type:text;}">
       <Coords points="669,98 867,98 880,126 870,193 751,224 751,251 779,265 839,265 870,279 870,367 806,377 771,414 727,422 727,462 758,500 761,533 793,548 863,551 877,575 877,1211 834,1218 819,1198 761,1194 61,1188 61,643 153,629 139,565 160,504 214,476 204,455 214,419 200,401 160,397 152,373 68,370 57,360 64,272 81,258 166,251 149,244 159,227 85,210 71,193 71,112 669,98"/>
       <TextLine id="eSc_line_91b3c4b6" custom="structure {type:default;}">
